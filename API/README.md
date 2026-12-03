@@ -1,8 +1,6 @@
-# Q3 - API (CO3)
+# API Lab
 
-- Save the raw JSON response from the API you called as `response.json`.
-- Save your Python script as `api_call.py`.
-- Explain in one or two sentences what the script prints.
+**API name:** JSONPlaceholder Users  
+**URL:** https://jsonplaceholder.typicode.com/users
 
-## What the API does
-<!-- Name of the API, the URL you called, and what data it returns -->
+The Python script requests user data from this API and converts the response to Python data. It prints the names and email addresses of the first five users.
