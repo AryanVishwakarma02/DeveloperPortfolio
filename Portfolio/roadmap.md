@@ -1,10 +1,10 @@
 # Learning roadmap
 
 ## Done so far
-- <!-- skill you learned, e.g. Linux file commands -->
+- PYHTON , JS , HTML , CSS
 
 ## Next 3 months
-- <!-- goal -->
+- RUST, C++ , API 
 
 ## Next 6-12 months
-- <!-- goal -->
+- Full Stack Developer
